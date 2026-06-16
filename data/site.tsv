@@ -1,0 +1,12 @@
+#key	value
+name	La Monde by Common-Planet
+byline	[todo: byline]
+safeName	commonplanet-world
+iconName	La Monde
+welcome-message	[todo: welcome]
+footer-message	[todo: footer]
+siteMenuName	CP World
+sections	Folk In: asia+africa+europe+north-america+south-america	TODO: +antarctica
+local-url	http://localhost/networks/common-planet/all/la-monde/
+live-url	https://la-monde.common-planet.org/
+year	2026
