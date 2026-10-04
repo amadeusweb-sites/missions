@@ -1,12 +1,21 @@
 #key	value
-name	La Monde by Common-Planet
-byline	[todo: byline]
-safeName	commonplanet-world
-iconName	La Monde
-welcome-message	[todo: welcome]
-footer-message	[todo: footer]
-siteMenuName	CP World
-sections	Folk In: asia+africa+europe+north-america+south-america	TODO: +antarctica
-local-url	http://localhost/networks/common-planet/all/la-monde/
-live-url	https://la-monde.common-planet.org/
+name	AmadeusWeb Missions (AOPs)
+byline	All Missions for a Life Divine
 year	2026
+
+|labels and messages
+iconName	Missions at AmadeusWeb
+siteMenuName	Missions Home
+description	Network for Global / Personal Missions In Unison.
+notes	Adopts the "Action Oriented Project" Modality for Acceleration and the Amadeus/DAWN Mentality for Proliferation and Momentum.
+footer-message	DAWN - Missions for the Grandeur of Tomorrow 
+
+|img and styles
+safeName	missions	//NOTE: used in getLogoOr
+mediakit	?palette=default
+|fonts	cursive=Eagle+Lake&menu=Quintessential&menu-size=1.3rem
+
+|technical
+sections	welcome, Folk In: asia+africa+europe+north-america+south-america, whois
+local-url	http://localhost/missions/www/
+live-url	https://missions.amadeusweb.in/
