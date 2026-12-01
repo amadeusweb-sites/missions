@@ -1,29 +1,21 @@
 <?php
-domain::add('missions', __DIR__, domain::SkipList, new domain([
-		'folder' => 'missions/',
+domain::add('dawn/missions', __DIR__, false, new domain([
+		'folder' => 'dawn/missions/',
 		'heading' => 'Missions @ DAWN',
-		'local' => 'http://localhost/missions/%subfol%/%site%/',
-		'live' => 'https://%site%.missions.amadeusweb.in/',
-		'local-base' => 'http://localhost/missions/%subfol%/',
-		'live-base' => 'https://%subfol%.missions.amadeusweb.in/',
+		'local' => 'http://localhost/dawn/missions/%subfol%/%site%/',
+		'live' => 'https://%site%.amadeusweb.in/',
+		'local-base' => 'http://localhost/dawn/missions/%subfol%/',
+		'live-base' => 'https://sites.amadeusweb.in/missions/%subfol%/',
 	],
 	['%folder%www',
-
+		'%folder%spirit/ideas',
+		'%folder%spirit/indic',
+		'%folder%education/pencil',
+		'%folder%global/actionparty',
 		],
 	[
 		'education',
-		'pacifism',
-		'culture',
-		//members
-		'people',
-		'organizations',
-		'coalitions',
-		//sos
-		'spirit', //spirit-in-matter
-		'earth', //earth-stewardship
-		'work', //work-ethos
-		'morals', //moral-health
-		'emotion', //emotional-development
-		//
+		'global',
+		'spirit',
 	],
 ));

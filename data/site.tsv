@@ -4,7 +4,7 @@ byline	All Missions for a Life Divine
 year	2026
 
 |labels and messages
-iconName	Missions at AmadeusWeb
+iconName	AW Missions
 siteMenuName	Missions Home
 description	Network for Global / Personal Missions In Unison.
 notes	Adopts the "Action Oriented Project" Modality for Acceleration and the Amadeus/DAWN Mentality for Proliferation and Momentum.
@@ -17,5 +17,5 @@ mediakit	?palette=default
 
 |technical
 sections	welcome, Folk In: asia+africa+europe+north-america+south-america, whois
-local-url	http://localhost/missions/www/
+local-url	http://localhost/dawn/missions/www/
 live-url	https://missions.amadeusweb.in/
